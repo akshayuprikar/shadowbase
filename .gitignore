@@ -1,0 +1,23 @@
+# Maven
+target/
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Logs
+*.log
+logs/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Local configuration
+application-local.properties
+
+# OS
+.DS_Store
+Thumbs.db
